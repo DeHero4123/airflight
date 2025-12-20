@@ -1,5 +1,3 @@
-Now the **JAVASCRIPT:**
-```javascript
 // ============================================
 // ULTIMATE LANDING PAGE JAVASCRIPT
 // Google Ads Compliant + Conversion Tracking
@@ -16,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const trackCall = (location) => {
         window.dataLayer.push({
             event: 'call_button_click',
-            phone: '+18442040234',
+            phone: '+18442129167',
             location: location,
             timestamp: new Date().toISOString()
         });
@@ -121,8 +119,3 @@ document.addEventListener('DOMContentLoaded', function() {
     
     console.log('✅ Airflight Landing Page Initialized');
 });
-```
-
-**COPY ALL THREE FILES** and paste them into your project! 🚀
-
-This is now **100% Google Ads compliant** while maintaining maximum conversion power!
