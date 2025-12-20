@@ -89,10 +89,8 @@ ul {
    MOBILE STICKY BAR
    ============================================ */
 
-<!-- Add this CSS to your styles.css or in a <style> tag -->
-<style>
 /* ============================================
-   SLEEK MOBILE STICKY BAR - ULTRA CLEAN
+   MOBILE STICKY BAR
    ============================================ */
 
 .mobile-sticky-bar {
@@ -102,19 +100,19 @@ ul {
     right: 0;
     z-index: 9999;
     display: none;
-    background: transparent; /* Removed white background */
-    padding: 0 1rem 1rem 1rem; /* Reduced padding */
+    background: transparent;
+    padding: 0 1rem 1rem 1rem;
     padding-bottom: calc(1rem + env(safe-area-inset-bottom));
-    pointer-events: none; /* Allow clicks through transparent area */
+    pointer-events: none;
 }
 
 .mobile-sticky-bar > * {
-    pointer-events: auto; /* Re-enable clicks on actual elements */
+    pointer-events: auto;
 }
 
 .sticky-status {
     position: absolute;
-    top: -32px; /* Moved up more for better spacing */
+    top: -32px;
     left: 50%;
     transform: translateX(-50%);
     background: linear-gradient(135deg, #001a33 0%, #003d66 100%);
@@ -151,7 +149,7 @@ ul {
     background: linear-gradient(135deg, #28a745 0%, #218838 100%);
     color: #fff;
     padding: 1.1rem 1.75rem;
-    border-radius: 16px; /* Smoother, more modern radius */
+    border-radius: 16px;
     box-shadow: 0 6px 20px rgba(40, 167, 69, 0.35), 
                 0 2px 8px rgba(0, 0, 0, 0.1);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -161,7 +159,6 @@ ul {
     overflow: hidden;
 }
 
-/* Subtle shine effect on button */
 .sticky-cta-btn::before {
     content: '';
     position: absolute;
@@ -216,14 +213,12 @@ ul {
     100% { transform: rotate(0deg); }
 }
 
-/* Show on mobile only */
 @media (max-width: 768px) {
     .mobile-sticky-bar {
         display: block;
     }
 }
 
-/* Extra polish for very small screens */
 @media (max-width: 380px) {
     .sticky-cta-btn {
         padding: 1rem 1.5rem;
@@ -237,7 +232,6 @@ ul {
         font-size: 2rem;
     }
 }
-</style>
 
 /* ============================================
    URGENCY STRIP
