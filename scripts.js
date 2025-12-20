@@ -83,38 +83,15 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     // ============================================
-    // MOBILE STICKY BAR BEHAVIOR
+    // MOBILE STICKY BAR BEHAVIOR - FIXED TO SHOW IMMEDIATELY
     // ============================================
     
     const stickyBar = document.querySelector('.mobile-sticky-bar');
-    const hero = document.querySelector('.hero-section');
     
-    if (stickyBar && hero) {
-        const showStickyBar = () => {
-            const heroBottom = hero.offsetTop + hero.offsetHeight;
-            const scrollPos = window.scrollY;
-            
-            if (scrollPos > heroBottom - 100) {
-                stickyBar.style.transform = 'translateY(0)';
-            } else {
-                stickyBar.style.transform = 'translateY(150%)';
-            }
-        };
-        
-        // Initial check
-        showStickyBar();
-        
-        // Check on scroll (throttled)
-        let ticking = false;
-        window.addEventListener('scroll', () => {
-            if (!ticking) {
-                window.requestAnimationFrame(() => {
-                    showStickyBar();
-                    ticking = false;
-                });
-                ticking = true;
-            }
-        });
+    if (stickyBar) {
+        // Show sticky bar immediately on mobile
+        stickyBar.style.transform = 'translateY(0)';
+        stickyBar.style.transition = 'transform 0.3s ease';
     }
     
     console.log('✅ Airflight Landing Page Initialized');
